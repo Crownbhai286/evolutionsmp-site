@@ -17,7 +17,8 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(`https://${SERVER_CONFIG.storeDomain}`),
   title: `${SERVER_CONFIG.name} » Season 2`,
-  description: `The premier Minecraft Survival network for Java & Bedrock. You can't imagine what's coming next. Connect to ${SERVER_CONFIG.javaIp}`,
+  description:
+    "Risk it all. Protect what's yours. Survive, grow stronger, and build your legacy in EvolutionSMP.",
   icons: {
     icon: [
       { url: "/favicon.ico" },
@@ -42,13 +43,14 @@ export const metadata: Metadata = {
   authors: [{ name: "EvolutionSMP Team" }],
   openGraph: {
     title: `${SERVER_CONFIG.name} » Season 2`,
-    description: `You can't imagine what's coming next. Join with ${SERVER_CONFIG.javaIp}`,
+    description:
+      "Risk it all. Protect what's yours. Survive, grow stronger, and build your legacy in EvolutionSMP.",
     url: `https://${SERVER_CONFIG.storeDomain}`,
     siteName: SERVER_CONFIG.name,
     images: [
       {
-        url: `https://${SERVER_CONFIG.storeDomain}/logo.png`,
-        secureUrl: `https://${SERVER_CONFIG.storeDomain}/logo.png`,
+        url: `https://${SERVER_CONFIG.storeDomain}/logo.png?v=2`,
+        secureUrl: `https://${SERVER_CONFIG.storeDomain}/logo.png?v=2`,
         width: 824,
         height: 817,
         type: "image/png",
@@ -61,8 +63,9 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary",
     title: `${SERVER_CONFIG.name} » Season 2`,
-    description: `You can't imagine what's coming next. Join with ${SERVER_CONFIG.javaIp}`,
-    images: [`https://${SERVER_CONFIG.storeDomain}/logo.png`],
+    description:
+      "Risk it all. Protect what's yours. Survive, grow stronger, and build your legacy in EvolutionSMP.",
+    images: [`https://${SERVER_CONFIG.storeDomain}/logo.png?v=2`],
   },
 };
 
